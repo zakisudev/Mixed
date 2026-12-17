@@ -11,9 +11,9 @@
     "vite": "latest"
   },
   "scripts": {
-    "start": "node init && vite",
-    "dev": "node init && vite",
-    "build": "node init && vite build",
+    "start": "vite",
+    "dev": "vite",
+    "build": "vite build",
     "preview": "vite preview"
   }
 }
